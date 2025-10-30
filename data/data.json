@@ -1,0 +1,223 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Ragul",
+        "profile_pic": "src/assets/Ragul.png"
+      },
+      "image": "src/assets/Ragul.png",
+      "caption": "Pain teach you what love cannot❤‍🩹",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "Vinoth",
+          "comment": "Wow! Beautiful shot 😍"
+        },
+        {
+          "user": "Ashwin",
+          "Comment": "This photo is pure vibes 🔥"
+        }
+      ],
+      "timestamp": "2025-10-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Vinoth",
+        "profile_pic": "src/assets/Vinoth.png"
+      },
+      "image": "src/assets/Vinoth.png",
+      "caption": "🫴✨🫣❤‍🩹",
+      "likes": 110,
+      "comments": [
+        {
+          "user": "Ragul",
+          "comment": "Such a cool shot bro 📸"
+        },
+        {
+          "user": "Ashwin",
+          "Comment": "The colors are stunning 🎨"
+        }
+      ],
+      "timestamp": "2025-10-25T15:22:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Abi",
+        "profile_pic": "src/assets/Abinesh.R.jpg"
+      },
+      "image": "src/assets/Abinesh.R.jpg",
+      "caption": "Push your mind🕊🕊",
+      "likes": 140,
+      "comments": [
+        {
+          "user": "Vinoth",
+          "comment": "Perfect weekend click 😍"
+        },
+        {
+          "user": "Ragul",
+          "Comment": "Nice angle bro 👌"
+        }
+      ],
+      "timestamp": "2025-10-24T06:45:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "Antony",
+        "profile_pic": "src/assets/Antony.png"
+      },
+      "image": "src/assets/Antony.png",
+      "caption": "Coimbatore Memories👍🍻💥",
+      "likes": 140,
+      "comments": [
+        {
+          "user": "Vinoth",
+          "comment": "Such a peaceful vibe 🌿"
+        },
+        {
+          "user": "Ragul",
+          "Comment": "Perfect frame and lighting 🔥"
+        }
+      ],
+      "timestamp": "2025-10-22T21:40:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "Rathivarman",
+    "profile_pic": "src/assets/Rathi.jpg"
+  },
+  "suggestion": [
+    {
+      "id": "101",
+      "username": "Ragul",
+      "profile_pic": "src/assets/Ragul.png"
+    },
+    {
+      "id": "102",
+      "username": "Vinoth",
+      "profile_pic": "src/assets/Vinoth.png"
+    },
+    {
+      "id": "103",
+      "username": "Abi",
+      "profile_pic": "src/assets/Abinesh.R.jpg"
+    },
+    {
+      "id": "104",
+      "username": "Hariprasath",
+      "profile_pic": "src/assets/Antony.png"
+    },
+    {
+      "id": "105",
+      "username": "Ashwin",
+      "profile_pic": "src/assets/Ashwin.png"
+    },
+    {
+      "id": "106",
+      "username": "Sriram",
+      "profile_pic": "src/assets/Lio.png"
+    },
+    {
+      "id": "107",
+      "username": "Abinesh",
+      "profile_pic": "src/assets/Abinesh.L.png"
+    },
+    {
+      "id": "108",
+      "username": "Sathish",
+      "profile_pic": "src/assets/Sadish.png"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "Ragul",
+        "profile_pic": "src/assets/Ragul.png"
+      },
+      "image": "src/assets/Ragul.png"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "Vinoth",
+        "profile_pic": "src/assets/Vinoth.png"
+      },
+      "image": "src/assets/Vinoth.png"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "Abinesh",
+        "profile_pic": "src/assets/Abinesh.R.jpg"
+      },
+      "image": "src/assets/Abinesh.R.jpg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "Antony",
+        "profile_pic": "src/assets/Antony.png"
+      },
+      "image": "src/assets/Antony.png"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "Ashwin",
+        "profile_pic": "src/assets/Ashwin.png"
+      },
+      "image": "src/assets/Ashwin.png"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "Abinesh.L",
+        "profile_pic": "src/assets/Abinesh.L.png"
+      },
+      "image": "src/assets/Abinesh.L.png"
+    },
+    {
+      "id": "7",
+      "user": {
+        "id": 107,
+        "username": "Sriram",
+        "profile_pic": "src/assets/Lio.png"
+      },
+      "image": "src/assets/Lio.png"
+    },
+    {
+      "id": "8",
+      "user": {
+        "id": 108,
+        "username": "Sathish",
+        "profile_pic": "src/assets/Sadish.png"
+      },
+      "image": "src/assets/Sadish.png"
+    },
+    {
+      "id": "9",
+      "user": {
+        "id": 109,
+        "username": "SanjaiKumar",
+        "profile_pic": "src/assets/Bachu.png"
+      },
+      "image": "src/assets/Bachu.png"
+    }
+  ],
+  "followers": []
+}
